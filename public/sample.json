@@ -1,0 +1,441 @@
+{
+  "is_valid_study_material": true,
+  "error_message": null,
+  "title": "Sinh học 11 (GDPT 2018): Trao đổi nước và khoáng ở thực vật",
+  "summary": "Thực vật hấp thụ nước theo cơ chế thẩm thấu và hấp thụ ion khoáng theo cơ chế thụ động hoặc chủ động qua hệ rễ. Nước và khoáng được vận chuyển từ rễ lên lá qua mạch gỗ (xylem), trong khi các chất hữu cơ quang hợp được vận chuyển qua mạch rây (phloem). Quá trình thoát hơi nước ở lá chủ yếu qua khí khổng tạo động lực hút nước và giúp điều hòa nhiệt độ bề mặt lá.",
+  "mindmap_code": "mindmap\n  root((Trao đổi nước và khoáng))\n    Hấp thụ ở rễ\n      Thẩm thấu nước thụ động\n      Hấp thụ khoáng chủ động ATP\n      Gian bào bị chặn bởi đai Caspari\n      Tế bào chất qua cầu sinh chất\n    Vận chuyển trong thân\n      Mạch gỗ vận chuyển nước khoáng\n      Ba động lực dòng mạch gỗ\n      Mạch rây vận chuyển sucrose\n    Thoát hơi nước ở lá\n      Chủ yếu qua khí khổng\n      Điều tiết bằng đóng mở khí khổng",
+  "concepts": [
+    {
+      "id": "c1",
+      "term": "Cơ chế thẩm thấu (hấp thụ nước ở rễ)",
+      "definition": "Sự di chuyển thụ động của nước từ môi trường đất có thế nước cao (dung dịch nhược trương) vào tế bào lông hút có thế nước thấp hơn (dung dịch ưu trương).",
+      "example": "Rễ cây hấp thụ nước mạnh sau cơn mưa khi nồng độ chất tan trong đất thấp hơn dịch bào của tế bào lông hút.",
+      "source_quote": "Nước được hấp thụ vào rễ theo cơ chế thẩm thấu, đi từ nơi có thế nước cao (đất) đến nơi có thế nước thấp (tế bào lông hút).",
+      "source_verified": true
+    },
+    {
+      "id": "c2",
+      "term": "Hấp thụ khoáng chủ động",
+      "definition": "Sự vận chuyển các ion khoáng ngược chiều gradient nồng độ (từ đất có nồng độ thấp vào tế bào rễ có nồng độ cao), cần tiêu tốn năng lượng ATP và chất mang.",
+      "example": "Rễ lúa hấp thụ ion K+ và NO3- từ đất nghèo dinh dưỡng vào tế bào lông hút nhờ bơm ion tiêu tốn ATP.",
+      "source_quote": "Cơ chế chủ động vận chuyển ion khoáng ngược chiều gradient nồng độ, đòi hỏi tiêu tốn năng lượng ATP và có sự tham gia của protein mang.",
+      "source_verified": true
+    },
+    {
+      "id": "c3",
+      "term": "Con đường gian bào (Apoplast)",
+      "definition": "Con đường vận chuyển nước và khoáng đi qua không gian giữa các tế bào và thành tế bào, nhanh nhưng không được kiểm soát cho tới khi gặp đai Caspari ở nội bì.",
+      "example": "Khi nước đi theo thành tế bào đến lớp nội bì, đai Caspari chặn lại và buộc nước đi vào tế bào chất để kiểm soát lượng khoáng.",
+      "source_quote": "Con đường gian bào di chuyển qua thành tế bào và khoảng gian bào, đến lớp nội bì bị đai Caspari chặn lại nên phải chuyển sang con đường tế bào chất.",
+      "source_verified": true
+    },
+    {
+      "id": "c4",
+      "term": "Con đường tế bào chất (Symplast)",
+      "definition": "Con đường vận chuyển nước và khoáng xuyên qua tế bào chất của các tế bào vỏ rễ nhờ hệ thống cầu sinh chất, tốc độ chậm nhưng được kiểm soát chặt chẽ.",
+      "example": "Các ion khoáng đi qua màng sinh chất của tế bào lông hút rồi truyền lần lượt qua cầu sinh chất vào trung trụ.",
+      "source_quote": "Con đường tế bào chất vận chuyển nước và chất khoáng qua hệ thống cầu sinh chất giữa các tế bào, giúp kiểm soát lượng chất đi vào mạch gỗ.",
+      "source_verified": true
+    },
+    {
+      "id": "c5",
+      "term": "Mạch gỗ (Xylem)",
+      "definition": "Hệ thống ống dẫn gồm quản bào và mạch ống (là các tế bào chết hóa gỗ), vận chuyển dòng nước và ion khoáng một chiều từ rễ lên thân và lá.",
+      "example": "Nước và muối khoáng hòa tan đi lên ngọn cây gỗ cao hàng chục mét nhờ hệ thống mạch gỗ liên tục.",
+      "source_quote": "Dòng mạch gỗ gồm quản bào và mạch ống là các tế bào chết, vận chuyển chủ yếu nước và các ion khoáng từ rễ lên lá.",
+      "source_verified": true
+    },
+    {
+      "id": "c6",
+      "term": "Mạch rây (Phloem)",
+      "definition": "Hệ thống ống rây và tế bào kèm (là các tế bào sống), vận chuyển đường sucrose, amino acid và hormone từ cơ quan nguồn (lá) đến cơ quan chứa (rễ, quả, hạt).",
+      "example": "Đường sucrose tạo ra từ quang hợp ở lá khoai tây được vận chuyển xuống củ qua mạch rây để tích lũy tinh bột.",
+      "source_quote": "Dòng mạch rây gồm các tế bào sống là ống rây và tế bào kèm, vận chuyển sản phẩm quang hợp chủ yếu là sucrose từ lá xuống rễ và các cơ quan dự trữ.",
+      "source_verified": true
+    },
+    {
+      "id": "c7",
+      "term": "Thoát hơi nước qua khí khổng",
+      "definition": "Con đường thoát hơi nước chủ yếu ở lá, có vận tốc lớn và được điều chỉnh linh hoạt thông qua cơ chế đóng mở của hai tế bào khí khổng.",
+      "example": "Vào buổi trưa nắng gắt khi thiếu nước, tế bào khí khổng mất nước và khép lại để hạn chế mất nước cho cây.",
+      "source_quote": "Thoát hơi nước chủ yếu diễn ra qua khí khổng với tốc độ lớn và được điều tiết bằng cơ chế đóng mở khí khổng.",
+      "source_verified": true
+    },
+    {
+      "id": "c8",
+      "term": "Động lực của dòng mạch gỗ",
+      "definition": "Ba lực phối hợp đẩy và kéo cột nước liên tục từ rễ lên lá gồm: lực đẩy (áp suất rễ), lực hút do thoát hơi nước ở lá và lực liên kết giữa các phân tử nước với thành mạch gỗ.",
+      "example": "Hiện tượng ứ giọt ở mép lá vào sáng sớm ẩm ướt là minh chứng trực tiếp cho lực đẩy của áp suất rễ.",
+      "source_quote": "Động lực vận chuyển dòng mạch gỗ gồm ba lực: áp suất rễ (lực đẩy), lực hút do thoát hơi nước ở lá và lực liên kết giữa các phân tử nước với nhau và với thành mạch gỗ.",
+      "source_verified": true
+    }
+  ],
+  "cloze": [
+    {
+      "id": "cl1",
+      "sentence_with_blank": "Nước được hấp thụ từ đất vào tế bào lông hút của rễ theo cơ chế _____.",
+      "answer": "thẩm thấu",
+      "options": ["thẩm thấu", "chủ động", "nhập bào", "khuếch tán tăng cường"],
+      "hint": "Cơ chế thụ động đi từ nơi có thế nước cao đến nơi có thế nước thấp.",
+      "explanation": "Nước luôn di chuyển thụ động theo cơ chế thẩm thấu từ dung dịch đất (thế nước cao) vào tế bào lông hút (thế nước thấp).",
+      "source_quote": "Nước được hấp thụ vào rễ theo cơ chế thẩm thấu, đi từ nơi có thế nước cao (đất) đến nơi có thế nước thấp (tế bào lông hút).",
+      "source_verified": true
+    },
+    {
+      "id": "cl2",
+      "sentence_with_blank": "Quá trình hấp thụ ion khoáng ngược chiều gradient nồng độ cần tiêu tốn năng lượng _____.",
+      "answer": "ATP",
+      "options": ["ATP", "NADPH", "O2", "CO2"],
+      "hint": "Đồng tiền năng lượng phổ biến trong mọi tế bào sống.",
+      "explanation": "Hấp thụ khoáng chủ động ngược chiều nồng độ bắt buộc sử dụng năng lượng ATP từ hô hấp tế bào rễ.",
+      "source_quote": "Cơ chế chủ động vận chuyển ion khoáng ngược chiều gradient nồng độ, đòi hỏi tiêu tốn năng lượng ATP và có sự tham gia của protein mang.",
+      "source_verified": true
+    },
+    {
+      "id": "cl3",
+      "sentence_with_blank": "Ở lớp nội bì của rễ, cấu trúc _____ có vai trò chặn con đường gian bào để kiểm soát lượng nước và khoáng.",
+      "answer": "đai Caspari",
+      "options": ["đai Caspari", "cầu sinh chất", "mạch ống", "lớp cutin"],
+      "hint": "Một dải không thấm nước nằm trên thành tế bào nội bì.",
+      "explanation": "Đai Caspari làm bằng suberin không thấm nước buộc dòng gian bào phải đi qua màng sinh chất của tế bào nội bì để chọn lọc khoáng.",
+      "source_quote": "Con đường gian bào di chuyển qua thành tế bào và khoảng gian bào, đến lớp nội bì bị đai Caspari chặn lại nên phải chuyển sang con đường tế bào chất.",
+      "source_verified": true
+    },
+    {
+      "id": "cl4",
+      "sentence_with_blank": "Dòng mạch gỗ được cấu tạo từ các tế bào chết hóa gỗ gồm quản bào và _____.",
+      "answer": "mạch ống",
+      "options": ["mạch ống", "ống rây", "tế bào kèm", "tế bào khí khổng"],
+      "hint": "Các tế bào nối đầu với nhau tạo thành ống dẫn rỗng dài trong mạch gỗ.",
+      "explanation": "Mạch gỗ (xylem) gồm quản bào và mạch ống đều là tế bào chết đã mất tế bào chất giúp giảm lực cản dòng nước.",
+      "source_quote": "Dòng mạch gỗ gồm quản bào và mạch ống là các tế bào chết, vận chuyển chủ yếu nước và các ion khoáng từ rễ lên lá.",
+      "source_verified": true
+    },
+    {
+      "id": "cl5",
+      "sentence_with_blank": "Sản phẩm quang hợp chủ yếu được vận chuyển trong dòng mạch rây là đường _____.",
+      "answer": "sucrose",
+      "options": ["sucrose", "cellulose", "tinh bột", "glycogen"],
+      "hint": "Một loại đường đôi hòa tan tốt và ít phản ứng hóa học khi vận chuyển.",
+      "explanation": "Mạch rây vận chuyển chủ yếu đường sucrose cùng các amino acid, vitamin và hormone thực vật từ lá đến các cơ quan khác.",
+      "source_quote": "Dòng mạch rây gồm các tế bào sống là ống rây và tế bào kèm, vận chuyển sản phẩm quang hợp chủ yếu là sucrose từ lá xuống rễ và các cơ quan dự trữ.",
+      "source_verified": true
+    },
+    {
+      "id": "cl6",
+      "sentence_with_blank": "Ở lá cây, con đường thoát hơi nước chủ yếu và được điều tiết linh hoạt là qua _____.",
+      "answer": "khí khổng",
+      "options": ["khí khổng", "lớp cutin", "lông hút", "vỏ thân"],
+      "hint": "Cấu trúc gồm hai tế bào hình hạt đậu nằm chủ yếu ở biểu bì lá.",
+      "explanation": "Thoát hơi nước qua khí khổng chiếm tỉ lệ lớn và có thể đóng mở tùy theo trạng thái no nước của tế bào khí khổng.",
+      "source_quote": "Thoát hơi nước chủ yếu diễn ra qua khí khổng với tốc độ lớn và được điều tiết bằng cơ chế đóng mở khí khổng.",
+      "source_verified": true
+    },
+    {
+      "id": "cl7",
+      "sentence_with_blank": "Trong ba động lực của dòng mạch gỗ, động lực đóng vai trò lực đẩy từ dưới lên là _____.",
+      "answer": "áp suất rễ",
+      "options": ["áp suất rễ", "lực hút ở lá", "lực liên kết nước", "áp suất khí quyển"],
+      "hint": "Lực sinh ra tại rễ gây nên hiện tượng rỉ nhựa và ứ giọt.",
+      "explanation": "Áp suất rễ là lực đẩy nước từ dưới lên, thể hiện rõ qua hiện tượng ứ giọt vào sáng sớm ở cây thân thảo.",
+      "source_quote": "Động lực vận chuyển dòng mạch gỗ gồm ba lực: áp suất rễ (lực đẩy), lực hút do thoát hơi nước ở lá và lực liên kết giữa các phân tử nước với nhau và với thành mạch gỗ.",
+      "source_verified": true
+    },
+    {
+      "id": "cl8",
+      "sentence_with_blank": "Trong con đường tế bào chất, nước và khoáng đi xuyên từ tế bào này sang tế bào khác qua hệ thống _____.",
+      "answer": "cầu sinh chất",
+      "options": ["cầu sinh chất", "đai Caspari", "lớp cutin", "quản bào"],
+      "hint": "Các kênh nhỏ nối liền tế bào chất giữa hai tế bào thực vật kế cận.",
+      "explanation": "Cầu sinh chất tạo thành mạng lưới liên thông tế bào chất giúp vận chuyển nước và khoáng có chọn lọc vào trung trụ.",
+      "source_quote": "Con đường tế bào chất vận chuyển nước và chất khoáng qua hệ thống cầu sinh chất giữa các tế bào, giúp kiểm soát lượng chất đi vào mạch gỗ.",
+      "source_verified": true
+    }
+  ],
+  "pairs": [
+    {
+      "id": "p1",
+      "left": "Mạch gỗ (Xylem)",
+      "right": "Vận chuyển nước và ion khoáng từ rễ lên lá",
+      "explanation": "Dòng mạch gỗ đi một chiều từ dưới lên trên qua quản bào và mạch ống.",
+      "source_quote": "Dòng mạch gỗ gồm quản bào và mạch ống là các tế bào chết, vận chuyển chủ yếu nước và các ion khoáng từ rễ lên lá."
+    },
+    {
+      "id": "p2",
+      "left": "Mạch rây (Phloem)",
+      "right": "Vận chuyển sucrose từ lá đến các cơ quan chứa",
+      "explanation": "Dòng mạch rây gồm các tế bào sống (ống rây và tế bào kèm).",
+      "source_quote": "Dòng mạch rây gồm các tế bào sống là ống rây và tế bào kèm, vận chuyển sản phẩm quang hợp chủ yếu là sucrose từ lá xuống rễ và các cơ quan dự trữ."
+    },
+    {
+      "id": "p3",
+      "left": "Đai Caspari",
+      "right": "Chặn con đường gian bào tại lớp nội bì rễ",
+      "explanation": "Giúp điều chỉnh và kiểm soát lượng nước, ion khoáng đi vào mạch gỗ.",
+      "source_quote": "Con đường gian bào di chuyển qua thành tế bào và khoảng gian bào, đến lớp nội bì bị đai Caspari chặn lại nên phải chuyển sang con đường tế bào chất."
+    },
+    {
+      "id": "p4",
+      "left": "Cơ chế thẩm thấu",
+      "right": "Nước đi từ nơi có thế nước cao đến thế nước thấp",
+      "explanation": "Đây là cơ chế hấp thụ nước thụ động ở tế bào lông hút.",
+      "source_quote": "Nước được hấp thụ vào rễ theo cơ chế thẩm thấu, đi từ nơi có thế nước cao (đất) đến nơi có thế nước thấp (tế bào lông hút)."
+    },
+    {
+      "id": "p5",
+      "left": "Hấp thụ khoáng chủ động",
+      "right": "Ngược chiều nồng độ và tiêu tốn năng lượng ATP",
+      "explanation": "Cần có protein mang trên màng sinh chất và năng lượng ATP.",
+      "source_quote": "Cơ chế chủ động vận chuyển ion khoáng ngược chiều gradient nồng độ, đòi hỏi tiêu tốn năng lượng ATP và có sự tham gia của protein mang."
+    },
+    {
+      "id": "p6",
+      "left": "Thoát hơi nước qua khí khổng",
+      "right": "Tốc độ lớn và được điều tiết bằng cơ chế đóng mở",
+      "explanation": "Là con đường thoát hơi nước chủ yếu ở lá cây.",
+      "source_quote": "Thoát hơi nước chủ yếu diễn ra qua khí khổng với tốc độ lớn và được điều tiết bằng cơ chế đóng mở khí khổng."
+    }
+  ],
+  "sequences": [
+    {
+      "id": "s1",
+      "concept_id": "c3",
+      "title": "Hành trình nước từ đất đi vào mạch gỗ ở rễ",
+      "steps": [
+        "Nước thẩm thấu từ đất (thế nước cao) vào tế bào lông hút",
+        "Nước di chuyển qua vỏ rễ theo con đường gian bào hoặc tế bào chất",
+        "Đến lớp nội bì, đai Caspari chặn dòng gian bào để kiểm soát nước và khoáng",
+        "Nước và ion khoáng đi vào trung trụ rồi vào hệ thống mạch gỗ (xylem)"
+      ],
+      "explanation": "Nước đi từ đất qua lông hút, vượt vỏ rễ, được kiểm soát bắt buộc bởi đai Caspari ở nội bì trước khi vào mạch gỗ.",
+      "source_quote": "Con đường gian bào di chuyển qua thành tế bào và khoảng gian bào, đến lớp nội bì bị đai Caspari chặn lại nên phải chuyển sang con đường tế bào chất."
+    },
+    {
+      "id": "s2",
+      "concept_id": "c8",
+      "title": "Cơ chế vận chuyển cột nước liên tục trong mạch gỗ lên lá",
+      "steps": [
+        "Áp suất rễ tạo lực đẩy nước từ dưới rễ lên phần gốc thân",
+        "Lực liên kết giữa các phân tử nước và thành mạch gỗ giữ cột nước không đứt đoạn",
+        "Quá trình thoát hơi nước qua khí khổng ở lá tạo sức hút mạnh từ trên cao",
+        "Nước và ion khoáng được kéo liên tục lên lá phục vụ quang hợp và điều hòa nhiệt"
+      ],
+      "explanation": "Ba động lực phối hợp nhịp nhàng từ dưới đẩy lên, liên kết giữa đường và trên hút mạnh tạo dòng mạch gỗ liên tục.",
+      "source_quote": "Động lực vận chuyển dòng mạch gỗ gồm ba lực: áp suất rễ (lực đẩy), lực hút do thoát hơi nước ở lá và lực liên kết giữa các phân tử nước với nhau và với thành mạch gỗ."
+    },
+    {
+      "id": "s3",
+      "concept_id": "c6",
+      "title": "Dòng vận chuyển chất hữu cơ trong mạch rây (Phloem)",
+      "steps": [
+        "Lá thực hiện quang hợp tổng hợp chất hữu cơ, chủ yếu là đường sucrose",
+        "Đường sucrose được nạp vào các ống rây nhờ sự hỗ trợ của tế bào kèm",
+        "Dòng mạch rây vận chuyển sucrose cùng amino acid và hormone đi khắp cơ thể cây",
+        "Chất hữu cơ được đưa tới cơ quan chứa (rễ, củ, quả, hạt) để sử dụng hoặc dự trữ"
+      ],
+      "explanation": "Mạch rây gồm các tế bào sống (ống rây và tế bào kèm) đảm nhận vận chuyển sản phẩm quang hợp từ cơ quan nguồn đến cơ quan chứa.",
+      "source_quote": "Dòng mạch rây gồm các tế bào sống là ống rây và tế bào kèm, vận chuyển sản phẩm quang hợp chủ yếu là sucrose từ lá xuống rễ và các cơ quan dự trữ."
+    },
+    {
+      "id": "s4",
+      "concept_id": "c7",
+      "title": "Quá trình điều tiết đóng khí khổng khi trời nắng gắt",
+      "steps": [
+        "Nhiệt độ môi trường tăng cao làm tốc độ thoát hơi nước qua lá tăng mạnh",
+        "Cây thiếu nước khiến hai tế bào khí khổng mất sức trương nước và mềm đi",
+        "Thành mỏng của tế bào khí khổng hết căng làm khe khí khổng khép hẹp lại",
+        "Lượng hơi nước thoát ra giảm xuống giúp cây tránh bị héo và bảo toàn nước"
+      ],
+      "explanation": "Khí khổng đóng mở linh hoạt theo hàm lượng nước trong tế bào khí khổng để cân bằng giữa thoát hơi nước và giữ nước.",
+      "source_quote": "Thoát hơi nước chủ yếu diễn ra qua khí khổng với tốc độ lớn và được điều tiết bằng cơ chế đóng mở khí khổng."
+    }
+  ],
+  "fact_checks": [
+    {
+      "id": "fc1",
+      "concept_id": "c1",
+      "statement": "Nước được hấp thụ vào tế bào lông hút của rễ theo cơ chế thẩm thấu, đi từ đất có thế nước cao vào tế bào có thế nước thấp.",
+      "is_true": true,
+      "trap_explanation": "Phát biểu CHUẨN XÁC: Hấp thụ nước ở rễ luôn là quá trình thụ động theo cơ chế thẩm thấu xuôi chiều thế nước.",
+      "source_quote": "Nước được hấp thụ vào rễ theo cơ chế thẩm thấu, đi từ nơi có thế nước cao (đất) đến nơi có thế nước thấp (tế bào lông hút).",
+      "source_verified": true
+    },
+    {
+      "id": "fc2",
+      "concept_id": "c2",
+      "statement": "Quá trình hấp thụ ion khoáng chủ động đi cùng chiều gradient nồng độ nên không cần tiêu tốn năng lượng ATP.",
+      "is_true": false,
+      "trap_explanation": "BỊ GÀI BẪY: Hấp thụ khoáng CHỦ ĐỘNG đi NGƯỢC chiều gradient nồng độ và bắt buộc tiêu tốn năng lượng ATP cùng protein mang.",
+      "source_quote": "Cơ chế chủ động vận chuyển ion khoáng ngược chiều gradient nồng độ, đòi hỏi tiêu tốn năng lượng ATP và có sự tham gia của protein mang.",
+      "source_verified": true
+    },
+    {
+      "id": "fc3",
+      "concept_id": "c3",
+      "statement": "Con đường gian bào di chuyển nhanh qua thành tế bào nhưng bị đai Caspari ở lớp nội bì chặn lại để kiểm soát lượng khoáng vào mạch gỗ.",
+      "is_true": true,
+      "trap_explanation": "Phát biểu CHUẨN XÁC: Đai Caspari không thấm nước ép dòng gian bào phải đi qua màng sinh chất tế bào nội bì.",
+      "source_quote": "Con đường gian bào di chuyển qua thành tế bào và khoảng gian bào, đến lớp nội bì bị đai Caspari chặn lại nên phải chuyển sang con đường tế bào chất.",
+      "source_verified": true
+    },
+    {
+      "id": "fc4",
+      "concept_id": "c5",
+      "statement": "Mạch gỗ (xylem) được cấu tạo từ các tế bào sống là ống rây và tế bào kèm để đẩy nước từ rễ lên lá.",
+      "is_true": false,
+      "trap_explanation": "BỊ GÀI BẪY: Đã đánh tráo khái niệm sang mạch rây! Mạch gỗ gồm quản bào và mạch ống đều là các TẾ BÀO CHẾT hóa gỗ.",
+      "source_quote": "Dòng mạch gỗ gồm quản bào và mạch ống là các tế bào chết, vận chuyển chủ yếu nước và các ion khoáng từ rễ lên lá.",
+      "source_verified": true
+    },
+    {
+      "id": "fc5",
+      "concept_id": "c6",
+      "statement": "Sản phẩm quang hợp chủ yếu được vận chuyển trong dòng mạch rây từ lá đến các cơ quan dự trữ là đường sucrose.",
+      "is_true": true,
+      "trap_explanation": "Phát biểu CHUẨN XÁC: Đường sucrose hòa tan tốt và ít biến đổi hóa học là thành phần chủ đạo trong dịch mạch rây.",
+      "source_quote": "Dòng mạch rây gồm các tế bào sống là ống rây và tế bào kèm, vận chuyển sản phẩm quang hợp chủ yếu là sucrose từ lá xuống rễ và các cơ quan dự trữ.",
+      "source_verified": true
+    },
+    {
+      "id": "fc6",
+      "concept_id": "c7",
+      "statement": "Thoát hơi nước qua khí khổng có vận tốc nhỏ và hoàn toàn không thể điều chỉnh khi cây thiếu nước.",
+      "is_true": false,
+      "trap_explanation": "BỊ GÀI BẪY: Đã trộn với đặc điểm của lớp cutin! Thoát hơi nước qua khí khổng có vận tốc LỚN và ĐIỀU TIẾT ĐƯỢC nhờ đóng mở khí khổng.",
+      "source_quote": "Thoát hơi nước chủ yếu diễn ra qua khí khổng với tốc độ lớn và được điều tiết bằng cơ chế đóng mở khí khổng.",
+      "source_verified": true
+    },
+    {
+      "id": "fc7",
+      "concept_id": "c8",
+      "statement": "Động lực của dòng mạch gỗ gồm sự phối hợp của ba lực: áp suất rễ, lực hút do thoát hơi nước ở lá và lực liên kết của nước.",
+      "is_true": true,
+      "trap_explanation": "Phát biểu CHUẨN XÁC: Cả ba lực đều cần thiết để đưa cột nước liên tục lên tận ngọn cây cao.",
+      "source_quote": "Động lực vận chuyển dòng mạch gỗ gồm ba lực: áp suất rễ (lực đẩy), lực hút do thoát hơi nước ở lá và lực liên kết giữa các phân tử nước với nhau và với thành mạch gỗ.",
+      "source_verified": true
+    },
+    {
+      "id": "fc8",
+      "concept_id": "c4",
+      "statement": "Con đường tế bào chất đi hoàn toàn bên ngoài màng sinh chất nên không thể chọn lọc các ion khoáng đi vào trung trụ.",
+      "is_true": false,
+      "trap_explanation": "BỊ GÀI BẪY: Con đường tế bào chất đi xuyên QUA tế bào chất nhờ hệ thống cầu sinh chất nên được màng sinh chất kiểm soát chặt chẽ.",
+      "source_quote": "Con đường tế bào chất vận chuyển nước và chất khoáng qua hệ thống cầu sinh chất giữa các tế bào, giúp kiểm soát lượng chất đi vào mạch gỗ.",
+      "source_verified": true
+    }
+  ],
+  "mcq": [
+    {
+      "id": "m1",
+      "question": "Nước di chuyển từ đất vào tế bào lông hút của rễ theo cơ chế nào?",
+      "options": [
+        "Thẩm thấu (từ nơi thế nước cao đến thế nước thấp)",
+        "Vận chuyển chủ động cần tiêu tốn ATP",
+        "Nhập bào qua màng sinh chất",
+        "Đi từ nơi nồng độ chất tan cao đến nơi nồng độ chất tan thấp"
+      ],
+      "correct_index": 0,
+      "explanation": "Nước luôn thẩm thấu thụ động từ đất (thế nước cao) vào tế bào lông hút (thế nước thấp).",
+      "source_quote": "Nước được hấp thụ vào rễ theo cơ chế thẩm thấu, đi từ nơi có thế nước cao (đất) đến nơi có thế nước thấp (tế bào lông hút).",
+      "source_verified": true
+    },
+    {
+      "id": "m2",
+      "question": "Đặc điểm nào đúng với cơ chế hấp thụ ion khoáng chủ động ở rễ?",
+      "options": [
+        "Đi cùng chiều gradient nồng độ, không tốn ATP",
+        "Đi ngược chiều gradient nồng độ, cần ATP và protein mang",
+        "Chỉ xảy ra vào ban đêm khi khí khổng đóng",
+        "Không cần màng sinh chất chọn lọc"
+      ],
+      "correct_index": 1,
+      "explanation": "Vận chuyển chủ động đi ngược chiều nồng độ nên bắt buộc tiêu tốn năng lượng ATP và cần protein mang.",
+      "source_quote": "Cơ chế chủ động vận chuyển ion khoáng ngược chiều gradient nồng độ, đòi hỏi tiêu tốn năng lượng ATP và có sự tham gia của protein mang.",
+      "source_verified": true
+    },
+    {
+      "id": "m3",
+      "question": "Vai trò chính của đai Caspari ở lớp tế bào nội bì của rễ là gì?",
+      "options": [
+        "Tăng tốc độ khuếch tán khí O2 vào rễ",
+        "Tổng hợp đường sucrose cho mạch rây",
+        "Chặn con đường gian bào, buộc nước và khoáng đi qua tế bào chất để kiểm soát",
+        "Tạo lực hút nước từ khí khổng xuống rễ"
+      ],
+      "correct_index": 2,
+      "explanation": "Đai Caspari không thấm nước nên chặn dòng gian bào, buộc nước và khoáng đi qua màng sinh chất tế bào nội bì.",
+      "source_quote": "Con đường gian bào di chuyển qua thành tế bào và khoảng gian bào, đến lớp nội bì bị đai Caspari chặn lại nên phải chuyển sang con đường tế bào chất.",
+      "source_verified": true
+    },
+    {
+      "id": "m4",
+      "question": "Thành phần cấu tạo của mạch gỗ (xylem) gồm những loại tế bào nào?",
+      "options": [
+        "Ống rây và tế bào kèm (tế bào sống)",
+        "Quản bào và mạch ống (tế bào chết)",
+        "Tế bào biểu bì và tế bào khí khổng",
+        "Tế bào lông hút và tế bào nội bì"
+      ],
+      "correct_index": 1,
+      "explanation": "Mạch gỗ cấu tạo từ các tế bào chết hóa gỗ là quản bào và mạch ống.",
+      "source_quote": "Dòng mạch gỗ gồm quản bào và mạch ống là các tế bào chết, vận chuyển chủ yếu nước và các ion khoáng từ rễ lên lá.",
+      "source_verified": true
+    },
+    {
+      "id": "m5",
+      "question": "Chất hữu cơ chủ yếu được vận chuyển trong dòng mạch rây là gì?",
+      "options": [
+        "Tinh bột",
+        "Cellulose",
+        "Đường sucrose",
+        "Ion khoáng NO3-"
+      ],
+      "correct_index": 2,
+      "explanation": "Mạch rây vận chuyển sản phẩm quang hợp từ lá đến cơ quan dự trữ, chủ yếu ở dạng đường sucrose.",
+      "source_quote": "Dòng mạch rây gồm các tế bào sống là ống rây và tế bào kèm, vận chuyển sản phẩm quang hợp chủ yếu là sucrose từ lá xuống rễ và các cơ quan dự trữ.",
+      "source_verified": true
+    },
+    {
+      "id": "m6",
+      "question": "Nhận định nào sau đây đúng về quá trình thoát hơi nước qua khí khổng?",
+      "options": [
+        "Vận tốc nhỏ và không thể điều chỉnh",
+        "Vận tốc lớn và được điều tiết bằng cơ chế đóng mở khí khổng",
+        "Chỉ xảy ra ở rễ cây thân thảo",
+        "Làm ngừng hoàn toàn quá trình vận chuyển mạch gỗ"
+      ],
+      "correct_index": 1,
+      "explanation": "Thoát hơi nước qua khí khổng là con đường chủ yếu, có vận tốc lớn và điều tiết được.",
+      "source_quote": "Thoát hơi nước chủ yếu diễn ra qua khí khổng với tốc độ lớn và được điều tiết bằng cơ chế đóng mở khí khổng.",
+      "source_verified": true
+    },
+    {
+      "id": "m7",
+      "question": "Động lực của dòng mạch gỗ bao gồm sự phối hợp của ba lực nào?",
+      "options": [
+        "Áp suất rễ, lực hút do thoát hơi nước và lực liên kết của nước",
+        "Lực đẩy của lá, trọng lực và lực ma sát",
+        "Áp suất thẩm thấu của mạch rây, lực ly tâm và hô hấp",
+        "Chỉ có duy nhất lực đẩy của áp suất rễ"
+      ],
+      "correct_index": 0,
+      "explanation": "Dòng mạch gỗ đi lên nhờ áp suất rễ (lực đẩy), lực hút do thoát hơi nước ở lá và lực liên kết giữa các phân tử nước với thành mạch.",
+      "source_quote": "Động lực vận chuyển dòng mạch gỗ gồm ba lực: áp suất rễ (lực đẩy), lực hút do thoát hơi nước ở lá và lực liên kết giữa các phân tử nước với nhau và với thành mạch gỗ.",
+      "source_verified": true
+    },
+    {
+      "id": "m8",
+      "question": "Con đường tế bào chất vận chuyển nước và khoáng giữa các tế bào vỏ rễ thông qua cấu trúc nào?",
+      "options": [
+        "Lớp cutin trên biểu bì",
+        "Hệ thống cầu sinh chất",
+        "Khoảng không gian ngoài thành tế bào",
+        "Các ống khí khổng"
+      ],
+      "correct_index": 1,
+      "explanation": "Con đường tế bào chất đi xuyên qua hệ thống cầu sinh chất nối liền các tế bào sống.",
+      "source_quote": "Con đường tế bào chất vận chuyển nước và chất khoáng qua hệ thống cầu sinh chất giữa các tế bào, giúp kiểm soát lượng chất đi vào mạch gỗ.",
+      "source_verified": true
+    }
+  ]
+}
